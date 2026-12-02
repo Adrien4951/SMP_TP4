@@ -1,7 +1,8 @@
 {
     "files.encoding": "utf8",
     "C_Cpp.default.compilerPath": "C:/msys64/ucrt64/bin/g++.exe",
-    // CMake Tools : configuration du CMakeLists.txt dans build-cmake/
-    "cmake.buildDirectory": "${workspaceFolder}/build-cmake",
+    // CMake Tools : utiliser CMakePresets.json (g++ MSYS2 ucrt64).
+    // Le g++ de C:/msys64/mingw64 est incomplet (en-têtes manquants) : ne pas l'utiliser.
+    "cmake.useCMakePresets": "always",
     "cmake.debugConfig": { "cwd": "${workspaceFolder}/build-cmake" }
 }

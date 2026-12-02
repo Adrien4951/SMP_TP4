@@ -1,0 +1,21 @@
+{
+    "version": 3,
+    "configurePresets": [
+        {
+            "name": "ucrt64-debug",
+            "displayName": "Debug (g++ MSYS2 ucrt64)",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build-cmake",
+            "environment": {
+                "PATH": "C:/msys64/ucrt64/bin;$penv{PATH}"
+            },
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug",
+                "CMAKE_CXX_COMPILER": "C:/msys64/ucrt64/bin/g++.exe"
+            }
+        }
+    ],
+    "buildPresets": [
+        { "name": "ucrt64-debug", "configurePreset": "ucrt64-debug" }
+    ]
+}
