@@ -1,0 +1,19 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            // Compile TOUS les .cpp et copie les fichiers de données dans build/
+            "label": "Compiler TP4 (g++)",
+            "type": "shell",
+            "command": "${workspaceFolder}/build.bat",
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": { "executable": "cmd.exe", "args": ["/d", "/c"] }
+            },
+            "problemMatcher": ["$gcc"],
+            "group": { "kind": "build", "isDefault": true },
+            "presentation": { "reveal": "always", "clear": true },
+            "detail": "g++ MSYS2 : src/*.cpp -> build/tp4.exe"
+        }
+    ]
+}

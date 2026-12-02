@@ -1,0 +1,7 @@
+{
+    "files.encoding": "utf8",
+    "C_Cpp.default.compilerPath": "C:/msys64/ucrt64/bin/g++.exe",
+    // CMake Tools : configuration du CMakeLists.txt dans build-cmake/
+    "cmake.buildDirectory": "${workspaceFolder}/build-cmake",
+    "cmake.debugConfig": { "cwd": "${workspaceFolder}/build-cmake" }
+}
